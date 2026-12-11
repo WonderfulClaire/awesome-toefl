@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
-  - name: 💬 备考讨论 / 一般问题
-    url: https://github.com/WonderfulClaire/awesome-toefl/discussions
-    about: 方法交流、备考经验、题目讨论来 Discussions
+  - name: 🚀 在线练习台（无需 API Key 即可刷题）
+    url: https://wonderfulclaire.github.io/awesome-toefl/practice.html
+    about: 直接体验 2026 新版托福阅读、听力、口语、写作练习与范文
+  - name: 📖 贡献指南与写作规范
+    url: https://github.com/WonderfulClaire/awesome-toefl/blob/main/CONTRIBUTING.md
+    about: 提交考情回忆、勘误、新题或资源前请先阅读贡献说明
