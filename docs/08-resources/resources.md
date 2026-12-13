@@ -33,6 +33,7 @@
 | [TST Prep](https://www.youtube.com/@TSTPrep) | 免费视频里质量最高的一档：题型逐个拆解 + 完整模拟题，新版更新快 |
 | [E2 TOEFL](https://www.youtube.com/@E2TOEFL) | 方法论清晰，各单项都有系统播放列表 |
 | [NoteFull](https://www.youtube.com/@NoteFullTOEFLMastery) | 老牌托福频道，听力口语讲解细致（注意甄别旧版内容） |
+| [WinkLingo 英语影子跟读 & 词伙库](https://winklingo.com/zh/guides/ielts-speaking-ted-collocations) | 免费开放 77 万+ YouTube 原声与 TED/BBC 高频词伙检索，支持 4 国口音 0.85x 跟读、双语字幕插件（V7.2.0）与语速（WPM）筛选 |
 
 ### B 站（中文讲解，适合起步和搞懂难点）
 
