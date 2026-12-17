@@ -57,6 +57,7 @@
 | [AWL 学术词表](https://www.wgtn.ac.nz/lals/resources/academicwordlist) | 570 词族学术通用词，免费 |
 | 国产背单词 App（不背/墨墨/扇贝等） | 任选其一坚持完即可，部分功能 💰 |
 | [Test Your Vocab](https://testyourvocab.com/) | 每月一测词汇量，追踪增长曲线 |
+| [词光 Word Atlas](https://github.com/designfuchen/word-atlas) | 5,960+ Star 开源插画英语词库（7,298 学术高频词一词一画＋FSRS-6＋英美音例句），网页版免费，原生 iOS 版部分进阶功能 💰 |
 
 ### 用 Anki 自建三阶段词卡
 
