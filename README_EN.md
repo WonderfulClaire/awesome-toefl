@@ -13,7 +13,7 @@ Not another link dump — a complete path from 0 to your target score:
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Version](https://img.shields.io/badge/version-v1.0.0-blue)](CHANGELOG.md)
-[![Updated](https://img.shields.io/badge/updated-2026--08--13-brightgreen)](CHANGELOG.md)
+[![Updated](https://img.shields.io/badge/updated-2026--12--17-brightgreen)](CHANGELOG.md)
 [![Stars](https://img.shields.io/github/stars/WonderfulClaire/awesome-toefl?style=social)](https://github.com/WonderfulClaire/awesome-toefl/stargazers)
 [![TOEFL 2026](https://img.shields.io/badge/TOEFL-2026%20Redesign-blue.svg)](docs/01-getting-started/new-toefl-2026.md)
 
@@ -59,7 +59,7 @@ This repo does three things:
 | [📖 Vocabulary](docs/02-vocabulary/vocabulary-guide.md) | Self-test, spaced repetition, wordlist choice, Anki |
 | [📕 Reading](docs/03-reading/reading-guide.md) | Strategy under adaptive mode, 3 new question types, long-sentence training |
 | [🎧 Listening](docs/04-listening/listening-guide.md) | 4 new question types, intensive listening, note-taking |
-| [🎤 Speaking](docs/05-speaking/speaking-guide.md) | Listen & Repeat method, Interview framework &万能素材 |
+| [🎤 Speaking](docs/05-speaking/speaking-guide.md) | Listen & Repeat method, Interview framework & reusable stories |
 | [✍️ Writing](docs/06-writing/writing-guide.md) | Build-a-Sentence grammar, email templates, Academic Discussion high-score framework, 11 model essays |
 
 ### Part 3 · Tools & Execution
@@ -96,7 +96,7 @@ Reading without practicing is pointless. This repo ships a **practiceable, fixab
 
 1. **Practice first** 👉 [Online Practice App](https://wonderfulclaire.github.io/awesome-toefl/practice.html) — nothing to install, open and drill a set;
 2. **Then read** [Full guide to the 2026 TOEFL](docs/01-getting-started/new-toefl-2026.md) to understand what you're taking in 5 minutes;
-3. **Take** [one official free mock](docs/08-resources/resources.md#official-resources) to find your baseline;
+3. **Take** [one official free mock](docs/08-resources/resources.md) to find your baseline;
 4. **Pick** a plan from [Study plans](docs/01-getting-started/study-plans.md) and start executing;
 5. **Use** [AI prompts](docs/07-ai-prep/ai-toolkit.md) daily for grading and tutoring instead of expensive 1-on-1.
 
