@@ -13,7 +13,7 @@
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Version](https://img.shields.io/badge/version-v1.0.0-blue)](CHANGELOG.md)
-[![Updated](https://img.shields.io/badge/updated-2026--08--13-brightgreen)](CHANGELOG.md)
+[![Updated](https://img.shields.io/badge/updated-2026--12--17-brightgreen)](CHANGELOG.md)
 [![Stars](https://img.shields.io/github/stars/WonderfulClaire/awesome-toefl?style=social)](https://github.com/WonderfulClaire/awesome-toefl/stargazers)
 [![新版托福](https://img.shields.io/badge/TOEFL-2026%20新版-blue.svg)](docs/01-getting-started/new-toefl-2026.md)
 
