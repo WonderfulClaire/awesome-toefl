@@ -1,0 +1,62 @@
+name: Validate Repository
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Check required files and internal markdown links
+        run: |
+          python3 - <<'EOF'
+          import os, re, sys
+          from pathlib import Path
+
+          root = Path(".")
+          required = [
+              "README.md",
+              "README_EN.md",
+              "practice.html",
+              "tools/vocab/vocab.html",
+              "tools/writing-interactive.html",
+              "docs/08-resources/resources.md",
+          ]
+          errors = []
+          for req in required:
+              p = root / req
+              if not p.exists() or p.stat().st_size == 0:
+                  errors.append(f"Missing or empty required file: {req}")
+
+          link_re = re.compile(r'\[[^\]]*\]\(([^)]+)\)')
+          for md in sorted(root.rglob("*.md")):
+              if ".git" in md.parts:
+                  continue
+              text = md.read_text(encoding="utf-8")
+              # Strip fenced code blocks before scanning links
+              cleaned = re.sub(r"```[\s\S]*?```", "", text)
+              for raw in link_re.findall(cleaned):
+                  target = raw.strip().split()[0]
+                  if target.startswith(("http://", "https://", "mailto:", "#")):
+                      continue
+                  path_part = target.split("#", 1)[0]
+                  if not path_part:
+                      continue
+                  resolved = (md.parent / path_part).resolve()
+                  if not resolved.exists():
+                      errors.append(f"Broken relative link in {md}: {raw}")
+
+          if errors:
+              print("\n".join(errors))
+              sys.exit(1)
+          print("All required files and relative Markdown links are valid.")
+          EOF
