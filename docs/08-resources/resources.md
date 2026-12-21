@@ -110,6 +110,7 @@
 | [ETS TOEFL TestReady](https://www.ets.org/content/ets-org/language-master/in/home/preparation-toefl/testready.html) | ETS 官方备考平台，提供免费全长练习与四科反馈。开始前确认所选练习对应新版题型。 |
 | 国内在线刷题平台（考满分/小站/KMF 等） | 免费题库多，**注意确认已更新新版题型** |
 | [TST Prep 官网](https://tstprep.com/) | 免费模拟题与资料包，配合其 [YouTube 频道](https://www.youtube.com/@TSTPrep) 食用 |
+| [LingoLeap 2026 新托福 AI 模考](https://lingoleap.ai/mock-test) | 适配 2026 新版自适应题型与 1–6 分制的独立 AI 备考平台（非 ETS 官方产品）：提供 `PQ26-1` 免费完整四科 AI 模考、16 套免费 `PQ26` 阅读/听力单科练习及免费 `Mango AI 导师` 答疑；全库 126 套 2026 模考（含 `TPO26` 10 套与 `EQ26` 85+ 套）需 Plus/Premium 订阅 💰，AI 估分仅供诊断参考，建议搭配 ETS 官方材料使用 |
 
 ### 模考复盘模板
 
