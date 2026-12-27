@@ -57,7 +57,7 @@
 
 ## 五、词汇自测
 
-- 每月测一次词汇量（如 testyourvocab.com 或任意词汇量测试工具），画出增长曲线；
+- 每月测一次词汇量（如 [Vocalibur Vocabulary Test](https://vocalibur.app/en/english-vocabulary-size-test/) 或任意词汇量测试工具），画出增长曲线；
 - 达到 8000 后，把词汇时间从「背新词」转向「阅读中巩固 + 学科词过一遍」。
 
 ## 六、学科词速查清单
