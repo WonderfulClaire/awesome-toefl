@@ -93,6 +93,7 @@
 | --- | --- |
 | 主流大模型（ChatGPT / Claude / Gemini 等，语音模式尤佳） | 配合 [AI 提示词库](../07-ai-prep/ai-toolkit.md) 就是免费外教，部分 💰 |
 | [ELSA Speak](https://elsaspeak.com/) 💰 | 发音纠正 App，音标弱的考生适用 |
+| [回声森林](https://icodewoodsgames.github.io/echo-grove/) | 中文网页小游戏，音标零基础先练耳朵：听真人录音，分清 sheep / ship 这类只差一个元音的词。第一章（6 个单元音）免费、无需注册；后续章节未开放，计划一次买断 💰。打基础用，不是托福题 |
 | [Grammarly](https://www.grammarly.com/) | 写作语法自查（免费版够用） |
 | 系统自带 TTS / 在线 TTS | 把 AI 生成的句子转语音，自制「听后复述」题 |
 | [Ashore 托福 2026 面试题](https://tryashore.com/toefl/speaking/interview-questions) | 新版口语面试（Take an Interview）题目整理，免费、无需注册；同站另有免费的 [分数换算](https://tryashore.com/toefl/score-converter)。站内 AI 口语模考部分 💰，分数为 AI 估分，非官方成绩 |
